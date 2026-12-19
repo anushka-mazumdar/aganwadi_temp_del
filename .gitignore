@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production builds
+dist/
+build/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.venv
+env/
+venv/
+
+# Large data & generated databases
+data/lastmile.db
+*.geojson
+*.tar.gz
+*.zip
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# SQLite runtime files
+*.db-shm
+*.db-wal
+# AWW receipt confirmations (runtime data)
+receipts.db
+field_reports.db
+
+# Data Manager working folders
+lastmile-backend/data/uploads/
+lastmile-backend/data/backups/
+lastmile-check.txt
+
+# Built automatically from the CSV files on start-up (db/build.py)
+lastmile-backend/data/lastmile.db
+
+# Supply engine built on an earlier start (rebuilt automatically when data changes)
+lastmile-backend/data/.cache/
+*.log
